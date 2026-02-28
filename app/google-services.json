@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "815851202134",
+    "firebase_url": "https://lifelineconnect-45ad2-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "lifelineconnect-45ad2",
+    "storage_bucket": "lifelineconnect-45ad2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815851202134:android:fe05bbb879bb69a4df3df7",
+        "android_client_info": {
+          "package_name": "com.example.lifeline_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQWCNWCvmqW1sUrjRIiKTNWafXltL6Qog"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815851202134:android:c43d3665eee2ee1cdf3df7",
+        "android_client_info": {
+          "package_name": "com.example.lifelineadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQWCNWCvmqW1sUrjRIiKTNWafXltL6Qog"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
